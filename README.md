@@ -24,7 +24,6 @@ The model is trained on the malaria cell image dataset available on **Kaggle**.
 ML-Cell-Detection/
 │
 ├── ML infected cells.ipynb        # Main training notebook
-├── initial.py             # Optional script version
 ├── README.md
 └── dataset/               # Malaria cell images
 ```
@@ -92,4 +91,4 @@ The trained model achieves **~90–96% test accuracy** on the malaria cell datas
 ## Author
 
 Connor Seckerson
-Undergraduate Physics & Mathematics — Maynooth University
+
